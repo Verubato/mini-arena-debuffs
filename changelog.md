@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.0.5
+
+Updated for patch 12.1.7.
+
 ## 5.0.4
 
 - Fixed resetting to defaults not fully refreshing the saved settings.
